@@ -1,0 +1,9 @@
+# Dependencies and local data. Never commit secrets.
+node_modules/
+.env
+data/
+*.db
+*.db-wal
+*.db-shm
+*.log
+.DS_Store
